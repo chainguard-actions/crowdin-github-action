@@ -28,6 +28,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.6.0 | [`v3.6.0`](https://github.com/chainguard-actions/crowdin-github-action/tree/v3.6.0) | [`d651c77`](https://github.com/crowdin/github-action/commit/d651c77756acbe11a31d77a6fb79d8a239e1e05a) | [`HARDENING.md`](https://github.com/chainguard-actions/crowdin-github-action/blob/v3.6.0/HARDENING.md) |
 | v3.6.1 | [`v3.6.1`](https://github.com/chainguard-actions/crowdin-github-action/tree/v3.6.1) | [`c056ce8`](https://github.com/crowdin/github-action/commit/c056ce8775da27bb0648edc1b2164349b2a25cc0) | [`HARDENING.md`](https://github.com/chainguard-actions/crowdin-github-action/blob/v3.6.1/HARDENING.md) |
 | v4.0.0-beta.0 | [`v4.0.0-beta.0`](https://github.com/chainguard-actions/crowdin-github-action/tree/v4.0.0-beta.0) | [`f1b2bc3`](https://github.com/crowdin/github-action/commit/f1b2bc311be1da9ce60db1fd8663ff2c0b68e606) | [`HARDENING.md`](https://github.com/chainguard-actions/crowdin-github-action/blob/v4.0.0-beta.0/HARDENING.md) |
+| v4.0.0-beta.1 | [`v4.0.0-beta.1`](https://github.com/chainguard-actions/crowdin-github-action/tree/v4.0.0-beta.1) | [`8141ab9`](https://github.com/crowdin/github-action/commit/8141ab9c3ed68498b0fad77d0cd1a2aec1ec479a) | [`HARDENING.md`](https://github.com/chainguard-actions/crowdin-github-action/blob/v4.0.0-beta.1/HARDENING.md) |
 
 ## Privacy
 
